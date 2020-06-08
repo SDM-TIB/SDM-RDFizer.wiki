@@ -1,4 +1,4 @@
-# **Q:** What data formats can the SDM-RDFizer convert?
+**Q:** What data formats can the SDM-RDFizer convert?
 **A:** The SDM-RDFizer can convert the following data formats:
 * CSV
 * JSON
