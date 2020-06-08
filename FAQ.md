@@ -1,4 +1,4 @@
-**Q:** What data formats can the SDM-RDFizer convert?\n
+**Q:** What data formats can the SDM-RDFizer convert?
 **A:** The SDM-RDFizer can convert the following data formats:
 * CSV
 * Json
@@ -25,10 +25,10 @@ Example of configuration file: https://github.com/SDM-TIB/SDM-RDFizer/wiki/Insta
 **Q:** How can I run the SDM-RDFizer?
 **A:** We have two ways of running the SDM-RDFizer:
 * From the terminal:
-* * python3 rdfizer/run_rdfizer.py /path/to/configfile
+python3 rdfizer/run_rdfizer.py /path/to/configfile
 * Docker container:
-* * Building docker container. Note: All documents in the same folder of the Dockerfile will be copied to the container.
-* * * docker build -t rdfizer .
+Building docker container. Note: All documents in the same folder of the Dockerfile will be copied to the container.
+> docker build -t rdfizer .
 * * To run the application, you need to map your data volume to “/data” folder of the container where data, mappings and config files should be located:
 * * * docker run -d -p 4000:4000 -v /path/to/yourdata:/data rdfizer
 * * Send a POST request with the configuration file to RDFizer the file
