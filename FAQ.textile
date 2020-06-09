@@ -20,7 +20,7 @@
 * enrichment: When removing duplicates the SDM-RDFizer has two settings. If set to “yes”, the SDM-RDFizer uses hash tables for the storage of the generated triples (best performance). If set to “no”, the SDM-RDFizer uses arrays for the storage of the generated triples.
 * mapping: The location of the mapping.
 
-Example of a configuration file: https://github.com/SDM-TIB/SDM-RDFizer/wiki/Install&Run
+Example of a configuration file: [https://github.com/SDM-TIB/SDM-RDFizer/wiki/Install&Run](https://github.com/SDM-TIB/SDM-RDFizer/wiki/Install&Run)
 
 **Q:How can I run the SDM-RDFizer?**
 **A:** We have two ways of running the SDM-RDFizer:
@@ -35,7 +35,7 @@ docker run -d -p 4000:4000 -v /path/to/yourdata:/data rdfizer
 curl localhost:4000/graph_creation/data/your-config-file.ini
 4) Get the results from the container (if output folder is inside the data folder, results are already in your host)
 docker cp CONTAINER_ID:/app/path/to/output .
-5) Instead of installing from scratch, you can use the docker image we provide: (https://hub.docker.com/repository/docker/sdmtib/sdmrdfizer-server)
+5) Instead of installing from scratch, you can use the [docker image](https://hub.docker.com/repository/docker/sdmtib/sdmrdfizer-server) we have created.
 
 **Q: Where can I take a look at the experimental evaluations ran over SDM-RDFizer?**
-**A:** The experimental evaluation can be seen here: https://github.com/SDM-TIB/SDM-RDFizer-Experiments/
+**A:** The experimental evaluation can be seen here: [https://github.com/SDM-TIB/SDM-RDFizer-Experiments/](https://github.com/SDM-TIB/SDM-RDFizer-Experiments/)
