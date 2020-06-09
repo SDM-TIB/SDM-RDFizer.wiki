@@ -1,4 +1,5 @@
 **Q: What data formats can the SDM-RDFizer convert?**
+
 **A:** The SDM-RDFizer can convert the following data formats:
 * CSV
 * JSON
@@ -7,9 +8,11 @@
 * Postgres
 
 **Q: How are the transformation rules defined?**
+
 **A:** The SDM-RDFizer follows the transformation rules defined by RML. (https://rml.io/specs/rml/)
 
 **Q: How is the SDM-RDFizer configured?**
+
 **A:** The SDM-RDFizer requires a configuration file. The configuration file has the following fields:
 * main_directory: The folder where the mapping and data sources are located. 
 * number_of_datasets: The number of datasets to be converted.
@@ -23,6 +26,7 @@
 Example of a configuration file: [https://github.com/SDM-TIB/SDM-RDFizer/wiki/Install&Run](https://github.com/SDM-TIB/SDM-RDFizer/wiki/Install&Run)
 
 **Q:How can I run the SDM-RDFizer?**
+
 **A:** We have two ways of running the SDM-RDFizer:
 * From the terminal:
 python3 rdfizer/run_rdfizer.py /path/to/configfile
@@ -38,4 +42,5 @@ docker cp CONTAINER_ID:/app/path/to/output .
 5) Instead of installing from scratch, you can use the [docker image](https://hub.docker.com/repository/docker/sdmtib/sdmrdfizer-server) we have created.
 
 **Q: Where can I take a look at the experimental evaluations ran over SDM-RDFizer?**
+
 **A:** The experimental evaluation can be seen here: [https://github.com/SDM-TIB/SDM-RDFizer-Experiments/](https://github.com/SDM-TIB/SDM-RDFizer-Experiments/)
