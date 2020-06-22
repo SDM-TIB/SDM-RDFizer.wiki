@@ -10,7 +10,7 @@
 *enrichment: When removing duplicates the RDFizer has two settings. When the option "yes" is chosen the RDFizer uses a hash table data structure that stores the generated triples (This option has the best possible performance). When the option "no" is chosen the RDFizer uses an array-based data structure to store the generated triples.
 * dbType: Indicates what type of database will be used. This can only be "mysql" or "postgres".
 
-**Section [dataset1]:**
+**Section [dataset1] or [dataset2] or ...:**
 * name: Name of the output file.
 * mapping: Location of the mapping.
 * user: User for the database. (This option is only necessary if a MySQL or Postgres database is being used)
