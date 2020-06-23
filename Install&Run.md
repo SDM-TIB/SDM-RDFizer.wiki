@@ -48,33 +48,30 @@ python3 rdfizer/run_rdfizer.py /path/to/config/FILE
 ```
 
 # Parameters to Run the SDM-RDFizer
-The SDM-RDFizer receives as input a configuration file that indicates the location of the RML triple maps and the output RDF knowledge graph. This file indicates the values of additional variables required during the process of RDF knowledge graph creation:
-```
-main_directory: path to where the file RML triple maps are located. 
-number_of_datasets: number of datasets to be semantified
-output_folder: path and file where the output RDF knowledge graph will be stored
-all_in_one_file: in case multiple datasets are semantified, if the resulting RDF knowledge graphs will be stored in one or multiple file. Options: yes: all the RDF triples will be stored in one file; no: otherwise.
-remove_duplicate: indicates if duplicates will be removed from the output RDF knowledge graph. Options: yes: duplicated RDF triples will be eliminated; no: otherwise.
-name: name of the file that will store the integrated RDF knowledge graph, whenever the all_in_one_file option is yes.
-enrichment: If optimized duplicate removal functionalities are turned on or off. Options: yes: optimized duplicate removal functionalities are turned on; no: otherwise.
-```
+The SDM-RDFizer receives as input a configuration file that indicates the location of the RML triple maps and the output RDF knowledge graph. This file indicates the values of additional variables required during the process of RDF knowledge graph creation. 
 
-Additionally, for each dataset an entry of the dataset needs to be defined; the variables to be defined are as follows:
+**Section [default]:**
+* main_directory: The directory where the data sources and mapping are located.
 
-```
-name: name of the file that will store the RDF knowledge graph resulting from executing the mappings indicated in the variable mapping in the entry dataset.
-mapping: location of the file where the RML triple maps are defined and will be executed over the dataset in the entry dataset.
-dbType: the type of database management system from where data is collected. Options: mysql, postgres
-```
+**Section [datasets]:**
+* number_of_datasets: How many datasets will be converted to a knowledge graph.
+* output_folder: The location where the output file will be generated.
+* all_in_one_file: When multiple data sources are converted, each dataset will have its own output file. This option allows the user to choose instead of having multiple output files to just have one output file.
+* remove_duplicate: Remove duplicates from the knowledge graph.
+* name: Name for the stats file, as well as, if the option all_in_one_file is "yes", then it will be the name of the output file.
+*enrichment: When removing duplicates the RDFizer has two settings. When the option "yes" is chosen the RDFizer uses a hash table data structure that stores the generated triples (This option has the best possible performance). When the option "no" is chosen the RDFizer uses an array-based data structure to store the generated triples.
+* dbType: Indicates what type of database will be used. This can only be "mysql" or "postgres".
 
-Finally, if the data sources are stored in a database, the following properties have to be also defined for each dataset:
-```
-user: the name of the user in the database
-password: the password of the account 
-host: host of the database management system
-port: port to access the database management system
+**Section [dataset1] or [dataset2] or ...:**
+* name: Name of the output file.
+* mapping: Location of the mapping.
+* user: User for the database. (This option is only necessary if a MySQL or Postgres database is being used)
+* password: Password for the database. (This option is only necessary if a MySQL or Postgres database is being used)
+* host: Host for the database. (This option is only necessary if a MySQL or Postgres database is being used)
+* port: Port for the database. (This option is only necessary if a MySQL database is being used)
+* db: Postgres database is being used. (This option is only necessary if a Postgres database is being used)
+ 
 
-```
 
 ## Examples of configurations
 
