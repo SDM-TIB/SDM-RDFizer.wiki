@@ -50,7 +50,7 @@ python3 rdfizer/run_rdfizer.py /path/to/config/FILE
 # Parameters to Run the SDM-RDFizer
 The SDM-RDFizer receives as input a configuration file that indicates the location of the RML triple maps and the output RDF knowledge graph. This file indicates the values of additional variables required during the process of RDF knowledge graph creation. 
 
-The description of each parameters of the configuration file can be found here: https://github.com/SDM-TIB/SDM-RDFizer/wiki/The-Parameters-of-the-Configuration-file
+The description of each parameters of the configuration file can be found here: [https://github.com/SDM-TIB/SDM-RDFizer/wiki/The-Parameters-of-the-Configuration-file](https://github.com/SDM-TIB/SDM-RDFizer/wiki/The-Parameters-of-the-Configuration-file)
  
 ## Examples of configurations
 
