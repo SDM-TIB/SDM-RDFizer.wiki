@@ -13,15 +13,8 @@
 
 **Q: How is the SDM-RDFizer configured?**
 
-**A:** The SDM-RDFizer requires a configuration file. The configuration file has the following fields:
-* main_directory: The folder where the mapping and data sources are located. 
-* number_of_datasets: The number of datasets to be converted.
-* output_folder: The location where the output will be generated.
-* remove_duplicate: Remove duplicates from the output.
-* all_in_one_file: If there are multiple datasets, the SDM-RDFizer can generate only one output file.
-* name: Name of the output file.
-* enrichment: When removing duplicates the SDM-RDFizer has two settings. If set to “yes”, the SDM-RDFizer uses hash tables for the storage of the generated triples (best performance). If set to “no”, the SDM-RDFizer uses arrays for the storage of the generated triples.
-* mapping: The location of the mapping.
+**A:** The SDM-RDFizer requires a configuration file. 
+The description of each parameter of the configuration file: [https://github.com/SDM-TIB/SDM-RDFizer/wiki/The-Parameters-of-the-Configuration-file](https://github.com/SDM-TIB/SDM-RDFizer/wiki/The-Parameters-of-the-Configuration-file)
 
 Example of a configuration file: [https://github.com/SDM-TIB/SDM-RDFizer/wiki/Install&Run](https://github.com/SDM-TIB/SDM-RDFizer/wiki/Install&Run)
 
