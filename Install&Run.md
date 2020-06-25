@@ -17,7 +17,7 @@ To run the application, you need to map your data volume to `/data` folder of th
 docker run -d -p 4000:4000 -v /path/to/yourdata:/data rdfizer
 ```
 
-Send a POST request with the configuration file to RDFizer the file
+Send a GET request with the configuration file to RDFizer the file
 
 ```
 curl localhost:4000/graph_creation/data/your-config-file.ini
