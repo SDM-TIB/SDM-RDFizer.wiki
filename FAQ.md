@@ -38,7 +38,7 @@ docker cp CONTAINER_ID:/app/path/to/output .
 
 **A:** The experimental evaluation can be seen here: [https://github.com/SDM-TIB/SDM-RDFizer-Experiments/](https://github.com/SDM-TIB/SDM-RDFizer-Experiments/)
 
-**Q: What happened if the output folder wasn't generated from the docker container?
+**Q: What happened if the output folder wasn't generated from the docker container?**
 
 **A:** Since the output wasn't generated automatically this could mean that one of the following could have happened:
 * The files weren't properly uploaded to the docker container. To check this please run docker logs CONTAINER_ID. If the log says that your files don't exist, that means the files weren't properly uploaded. As a simpler way to upload the files, you can copy the files to the example folder in the root directory of the SDM-RDFier and upload the data from there. Please note that configuration and mapping files must reflect the fact that they're in the container. Also, when uploading the data, please use the complete path to the data.
