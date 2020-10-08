@@ -95,6 +95,7 @@ output_folder: ${default:main_directory}/graph
 all_in_one_file: no
 remove_duplicate: yes
 enrichment: yes
+name: output
 
 [dataset1]
 name: OutputRDFkg1
@@ -121,6 +122,7 @@ all_in_one_file: no
 remove_duplicate: yes
 enrichment: yes
 dbType: mysql
+name: output
 
 
 [dataset1]
@@ -147,7 +149,7 @@ ${default:main_directory}/mappingDataset1.ttl. Duplicates are eliminated from th
 
 ```
 [default]
-main_directory:  $HOME$/rml-test-cases/test-cases
+main_directory: /path/to/datasets
 
 [datasets]
 number_of_datasets: 1
@@ -156,7 +158,7 @@ all_in_one_file: no
 remove_duplicate: yes
 enrichment: yes
 dbType: postgres
-
+name: output
 
 [dataset1]
 user: postgres
