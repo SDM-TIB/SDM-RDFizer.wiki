@@ -72,9 +72,11 @@ enrichment: yes
 name: OutputRDFkg1
 
 [dataset1]
+name: OutputRDFkg-D1
 mapping: ${default:main_directory}/mappingDataset1.ttl 
 
 [dataset2]
+name: OutputRDFkg-D2
 mapping: ${default:main_directory}/mappingDataset2.ttl 
 ```
 
