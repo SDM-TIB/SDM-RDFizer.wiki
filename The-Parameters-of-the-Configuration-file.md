@@ -17,5 +17,5 @@
 * password: Password for the database. (This option is only necessary if a MySQL or Postgres database is being used)
 * host: Host for the database. (This option is only necessary if a MySQL or Postgres database is being used)
 * port: Port for the database. (This option is only necessary if a MySQL database is being used)
-* db: Postgres database is being used. (This option is only necessary if a Postgres database is being used)
+* db: Postgres database is being used. (This option is only necessary if a MySQL or Postgres database is being used)
  
