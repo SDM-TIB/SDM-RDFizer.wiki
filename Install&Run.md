@@ -138,6 +138,7 @@ user: root
 password: 06012009mj
 host: localhost
 port: 3306
+db: databaseInMySQL
 name: OutputRDFkg2
 mapping: ${default:main_directory}/mappingDataset2.ttl
 
