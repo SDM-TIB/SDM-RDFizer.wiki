@@ -5,25 +5,26 @@ The SDM-RDFizer can run by building a docker container or by installing the RDFf
 ## Accessing the SDM-RDFizer via a docker
 
 Building docker container.
-Note: All documents in the same folder of the Dockerfile will be copied to the container.
+> Note: All documents in the same folder of the Dockerfile will be copied to the container.
 
 ```
 docker build -t rdfizer .
 ```
 
-To run the application, you need to map your data volume to `/data` folder of the container where data, mappings and config files should be located:
+To run the application, you need to map your data volume to `/data` folder of the container. The folder `/data` will contain the data, mappings, and config files that will be used.
 
 ```
 docker run -d -p 4000:4000 -v /path/to/yourdata:/data rdfizer
 ```
 
-Send a GET request with the configuration file to RDFizer the file
+Send a GET request with the configuration file to SDM-RDFizer container.
+> Note: The entire localhost:4000/graph_creation/data/ command is necessary for the proper function of SDM-RDFizer container.
 
 ```
 curl localhost:4000/graph_creation/data/your-config-file.ini
 ```
 
-Get the results from container (if output folder is inside data folder, results are already in your host)
+Get the results from the container (if output folder is inside data folder, results are already in your host)
 
 ```
 docker cp CONTAINER_ID:/app/path/to/output .
