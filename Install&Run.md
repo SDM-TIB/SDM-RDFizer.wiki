@@ -48,7 +48,7 @@ pip install -r requeriments.txt
 python3 rdfizer/run_rdfizer.py /path/to/config/FILE
 ```
 
-## Running the SDM-RDFizer locally
+## Running the SDM-RDFizer locally with the Library
 
 ```
 pip install rdfizer
