@@ -48,6 +48,13 @@ pip install -r requeriments.txt
 python3 rdfizer/run_rdfizer.py /path/to/config/FILE
 ```
 
+## Running the SDM-RDFizer locally
+
+```
+pip install rdfizer
+python3 -m rdfizer -c /path/to/config/FILE
+```
+
 # Parameters to Run the SDM-RDFizer
 The SDM-RDFizer receives as input a configuration file that indicates the location of the RML triple maps and the output RDF knowledge graph. This file indicates the values of additional variables required during the process of RDF knowledge graph creation. 
 
