@@ -10,6 +10,7 @@
 * dbType: Indicates what type of database will be used. This can only be "mysql" or "postgres".
 * ordered: When the option is "yes", the SDM-RDFizer will organize the triples maps in such a way that the minimum amount of memory is consumed. When the option is "no", the SDM-RDFizer will not organize the triples maps. (_**Note: This parameter can only be used with the version of the SDM-RDFizer present in the beta branch**_.) 
 * enrichment: This parameter can only be used for CSV files. When the option is "yes", the SDM-RDFizer uses the `pandas` library to remove duplicate rows from the data source. When dealing with files larger than 1.2 GB, `pandas` does not work properly. For that reason, this parameter must be set to "no". This option allows the SDM-RDFizer to process the files with a different library. Unfortunately, this library does not remove duplicate rows from the data source.
+*output_format: This parameter indicates the format of the output Knowledge Graph. This can be either "n-triples" or "turtle". (Currently the turtle format can only be used for csv files)
 
 **Section [dataset1] or [dataset2] or ...:**
 * name: Name of the output file.
