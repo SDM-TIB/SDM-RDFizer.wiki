@@ -11,6 +11,7 @@
 * ordered: When the option is "yes", the SDM-RDFizer will organize the triples maps in such a way that the minimum amount of memory is consumed. When the option is "no", the SDM-RDFizer will not organize the triples maps. 
 * enrichment: This parameter can only be used for CSV files. When the option is "yes", the SDM-RDFizer uses the `pandas` library to remove duplicate rows from the data source. When dealing with files larger than 1.2 GB, `pandas` does not work properly. For that reason, this parameter must be set to "no". This option allows the SDM-RDFizer to process the files with a different library. Unfortunately, this library does not remove duplicate rows from the data source.
 * output_format: This parameter indicates the format of the output Knowledge Graph. This can be either "n-triples" or "turtle". (Currently the turtle format can only be used for csv files)
+* new_formulation: This parameter indicates which RML formulation will be used. This can be either "yes" or "no". Where "yes" indicates that RML's new formulation, while "no" indicates that old one will be used. The parameter is optional; if omitted, the old formulation is used by default.
 
 **Section [dataset1] or [dataset2] or ...:**
 * name: Name of the output file.
