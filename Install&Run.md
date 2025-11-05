@@ -78,6 +78,7 @@ all_in_one_file: yes
 remove_duplicate: yes
 enrichment: yes
 name: OutputRDFkg1
+new_formulation: no
 
 [dataset1]
 name: OutputRDFkg-D1
@@ -104,6 +105,7 @@ all_in_one_file: no
 remove_duplicate: yes
 enrichment: yes
 name: output
+new_formulation: no
 
 [dataset1]
 name: OutputRDFkg1
@@ -131,6 +133,7 @@ remove_duplicate: yes
 enrichment: yes
 dbType: mysql
 name: output
+new_formulation: no
 
 
 [dataset1]
@@ -168,6 +171,7 @@ remove_duplicate: yes
 enrichment: yes
 dbType: postgres
 name: output
+new_formulation: no
 
 [dataset1]
 user: postgres
